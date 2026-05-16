@@ -10,31 +10,36 @@ original text can be read in parallel.
 
 Files are organized into nine subdirectories by research area:
 
-- **`computation/`** — foundations: Turing, Shannon, Lovelace, Dijkstra, Carroll, Wolfram, Gödel
-- **`symbolic-ai/`** — GPS, ELIZA, frames, scripts, situation calculus, semantic nets, non-monotonic reasoning
-- **`neural-networks/`** — McCulloch-Pitts, backprop, Hopfield, Boltzmann, perceptron, Hebbian learning
-- **`language/`** — Chomsky, Bar-Hillel, Weaver, ATN parsers, BERT, GPT-3, scaling laws, chain-of-thought
-- **`interpretability/`** — sparse autoencoders, superposition, circuits, ACDC, IOI, grokking
-- **`neuromorphic/`** — spiking neural networks, Loihi, TrueNorth, memristors
-- **`complex-systems/`** — Conway, Langton, Lenia, reaction-diffusion, self-organization, morphogenesis
-- **`agents/`** — Dreamer, TDMPC, ReAct, Toolformer, Voyager, generative agents, world models
-- **`meta-learning/`** — MAML, prototypical networks, few-shot learning, in-context learning
+- [`computation/`](computation/) — foundations: Turing, Shannon, Lovelace, Dijkstra, Carroll, Wolfram, Gödel
+- [`symbolic-ai/`](symbolic-ai/) — GPS, ELIZA, frames, scripts, situation calculus, semantic nets, non-monotonic reasoning
+- [`neural-networks/`](neural-networks/) — McCulloch-Pitts, backprop, Hopfield, Boltzmann, perceptron, Hebbian learning
+- [`language/`](language/) — Chomsky, Bar-Hillel, Weaver, ATN parsers, BERT, GPT-3, scaling laws, chain-of-thought
+- [`interpretability/`](interpretability/) — sparse autoencoders, superposition, circuits, ACDC, IOI, grokking
+- [`neuromorphic/`](neuromorphic/) — spiking neural networks, Loihi, TrueNorth, memristors
+- [`complex-systems/`](complex-systems/) — Conway, Langton, Lenia, reaction-diffusion, self-organization, morphogenesis
+- [`agents/`](agents/) — Dreamer, TDMPC, ReAct, Toolformer, Voyager, generative agents, world models
+- [`meta-learning/`](meta-learning/) — MAML, prototypical networks, few-shot learning, in-context learning
 
 ## A few notable files
 
-| File | Paper |
-|------|-------|
-| File | Paper |
-|------|-------|
-| `computation/concepts_turing_computable_1936.py` | Turing (1936) — "On Computable Numbers": Turing machines, standard descriptions, description numbers, and the Universal Machine |
-| `computation/concepts_analytical_engine_lovelace_1843.py` | Lovelace (1843) — Notes on the Analytical Engine: conditionals, loops, and the first published algorithm |
-| `computation/concepts_shannon_information_1948.py` | Shannon (1948) — "A Mathematical Theory of Communication": entropy, channel capacity, source coding |
-| `neural-networks/concepts_mcculloch_pitts_neuron_1943.py` | McCulloch & Pitts (1943) — "A Logical Calculus of the Ideas Immanent in Nervous Activity": the first formal neuron model |
-| `neural-networks/concepts_backprop_gradient_1986.py` | Rumelhart, Hinton & Williams (1986) — "Learning Representations by Back-Propagating Errors" |
-| `neural-networks/concepts_perceptron_geometry_1969.py` | Minsky & Papert (1969) — *Perceptrons*: linear separability and the limits of single-layer networks |
-| `language/concepts_bert_pretraining_2018.py` | Devlin et al. (2018) — BERT: masked language modeling and next-sentence prediction |
-| `language/concepts_chain_of_thought_2022.py` | Wei et al. (2022) — chain-of-thought prompting |
-| `interpretability/concepts_sparse_autoencoder_monosemanticity_2023.py` | Bricken et al. (2023) — monosemanticity and sparse autoencoders for mechanistic interpretability |
+- [Lovelace (1843) — "Sketch of the Analytical Engine Invented by Charles Babbage"](computation/concepts_analytical_engine_lovelace_1843.py)
+  - conditionals, loops, and the first published algorithm
+- [Turing (1936) — "On Computable Numbers, with an Application to the Entscheidungsproblem"](computation/concepts_turing_computable_1936.py)
+  - Turing machines, standard descriptions, description numbers, and the Universal Machine
+- [McCulloch and Pitts (1943) — "A Logical Calculus of the Ideas Immanent in Nervous Activity"](neural-networks/concepts_mcculloch_pitts_neuron_1943.py)
+  - the first formal neuron model
+- [Shannon (1948) — "A Mathematical Theory of Communication"](computation/concepts_shannon_information_1948.py)
+  - entropy, channel capacity, source coding
+- [Minsky and Papert (1969) — "Perceptrons: An Introduction to Computational Geometry"](neural-networks/concepts_perceptron_geometry_1969.py)
+  - linear separability and the limits of single-layer networks
+- [Rumelhart, Hinton & Williams (1986) — "Learning Representations by Back-Propagating Errors"](neural-networks/concepts_backprop_gradient_1986.py)
+  - backpropagation through multi-layer networks; the algorithm that made deep learning possible
+- [Devlin et al. (2018) — "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"](language/concepts_bert_pretraining_2018.py)
+  - masked language modeling and next-sentence prediction; the pretraining paradigm
+- [Wei et al. (2022) — "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"](language/concepts_chain_of_thought_2022.py)
+  - intermediate reasoning steps as prompts unlock multi-step problem solving in LLMs
+- [Bricken, Templeton et al. (2023) — "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning"](interpretability/concepts_sparse_autoencoder_monosemanticity_2023.py)
+  - sparse autoencoders recover interpretable, monosemantic features from superposed representations
 
 ## Setup
 
@@ -57,7 +62,7 @@ files using the venv binaries directly, so activating the venv is not required.
 
 ## File naming
 
-```
+```text
 <area>/concepts_<slug>_<year>.py
 ```
 
