@@ -18,14 +18,26 @@ predating neural approaches and still relevant to formal reasoning systems.
 
 ## How the papers relate
 
-Three waves. The first (1945–1966) includes early visions and prototype systems: Bush's
-Memex, Shannon's chess program, McCarthy's Advice Taker, GPS, ELIZA. The second
-(1969–1986) is the knowledge representation era: situation calculus, frames, semantic
-networks, scripts, event calculus — attempts to encode common-sense knowledge. The third
-(1980–2011) addresses the brittleness of classical systems via non-monotonic logic
-(circumscription, default logic), description logics (KL-ONE), and efficient search
-(bidirectional heuristics, anytime A*). The Chinese Room (Searle, 1980) and the
-logicism critique appear here as philosophical challenges to the whole program.
+The papers fall into three historical waves.
+
+The **first wave** (1945–1966) covers early visions and prototype systems: Bush's Memex,
+Shannon's chess program, McCarthy's Advice Taker, GPS, and ELIZA.
+
+The **second wave** (1969–1986) is the knowledge representation era. The semantic
+network sub-arc is especially dense: Quillian's TLC (1969) is the first large-scale
+semantic memory model; Collins & Quillian (1969) ground it in psycholinguistics by
+showing retrieval time scales with hierarchical distance; spreading activation (Quillian
+1966, Collins & Loftus 1975) generalizes this to a continuous propagation model; and
+Sowa (1992, two entries) provides the encyclopedic taxonomy of semantic network types.
+Frames (Minsky 1974), situation calculus, scripts, and event calculus complete the wave.
+
+The **third wave** (1980–2011) addresses the brittleness of classical systems via
+non-monotonic logic (circumscription, default logic), description logics (KL-ONE), and
+efficient search (bidirectional heuristics, anytime A*). Levesque & Brachman (1987)
+anchor it theoretically: full first-order expressiveness makes inference intractable, and
+tractable subsets like KL-ONE's description logic trade expressiveness for decidability
+— a tradeoff that still shapes knowledge representation design. The Chinese Room (Searle
+1980) and the logicism critique appear as philosophical challenges to the whole program.
 
 ## Related areas
 

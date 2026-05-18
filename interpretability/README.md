@@ -3,7 +3,7 @@
 What are neural networks actually computing, and can we read it out? This directory covers
 mechanistic interpretability — the program of reverse-engineering transformer circuits,
 identifying features, and building tools for understanding what learned representations
-mean. All 10 files form a single coherent research arc from 2020 to 2024.
+mean. All 11 files form a single coherent research arc from 2020 to 2024.
 
 ## Where to start
 
@@ -22,9 +22,12 @@ mean. All 10 files form a single coherent research arc from 2020 to 2024.
 This is the most tightly coupled directory in the repo — a single research program rather
 than a survey of a field. The sequence is: circuits framework (2020) → transformer
 application (2021) → feature tooling and superposition (2022–2023) → scaling (2024).
-The IOI circuit (Wang et al., 2022) and ACDC (2023) are case studies in circuit
-identification. Grokking (2023) applies circuits thinking to generalization. ROME (2022)
-studies factual knowledge as localized, editable circuits.
+The IOI circuit (Wang et al., 2022), Olsson et al.'s induction heads (2022), and ACDC
+(2023) are case studies in circuit identification. Induction heads are a particularly
+important case: Olsson et al. show that a two-layer mechanism for copying patterns from
+context is the mechanistic basis for in-context learning, directly linking circuits
+research to the GPT-era empirical phenomenon. Grokking (2023) applies circuits thinking
+to generalization. ROME (2022) studies factual knowledge as localized, editable circuits.
 
 ## Related areas
 

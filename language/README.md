@@ -3,7 +3,7 @@
 How do machines process, generate, and understand language? This directory spans from
 information-theoretic and linguistic foundations (Weaver 1949, Chomsky 1956) through
 the long gap of rule-based NLP to the transformer era (2018+) and its scaling regime
-(2020–2022). With 25 files it is the largest area in the repo.
+(2020–2022). With 34 files it is the largest area in the repo.
 
 ## Where to start
 
@@ -16,14 +16,29 @@ the long gap of rule-based NLP to the transformer era (2018+) and its scaling re
 
 ## How the papers relate
 
-Two eras with a wide gap between them. The early era (1949–1970) covers information-
-theoretic MT (Weaver), formal grammars and the Chomsky-Skinner debate, Bar-Hillel's
-limits of fully automatic high-quality MT, and ATN parsers (Woods). There is then a
-jump to 2017–2018 when neural sequence models (transformers, BERT, T5) redefined the
-field. The 2020–2022 papers cover the scaling regime: scaling laws (Kaplan), GPT-3
-few-shot learning, emergent abilities, PaLM, Chinchilla, and the chain-of-thought
-prompting that enabled reasoning in large models. Knowledge-grounded language (ATOMIC,
-COMET, CSKM) and retrieval augmentation (RAG) sit alongside the pure scaling work.
+The papers fall into four clusters separated by a long gap in the middle.
+
+The **early era** (1949–1970) covers information-theoretic MT (Weaver), formal grammars
+and the Chomsky-Skinner debate, Bar-Hillel's limits of fully automatic MT, and ATN
+parsers (Woods). Neural sequence models then redefined the field starting in 2017–2018
+with transformers, BERT, and T5.
+
+The **scaling regime** (2020–2022) covers scaling laws (Kaplan), GPT-3 few-shot
+learning, emergent abilities, PaLM, Chinchilla, and chain-of-thought prompting.
+Knowledge-grounded language (ATOMIC, COMET, CSKM) and retrieval augmentation (RAG) sit
+alongside the pure scaling work.
+
+The **transformer efficiency and analysis** cluster (2019–2021) asks what transformers
+learn and how to make them cheaper: head pruning (Michel et al.) and BERT attention
+probing (Clark et al.) study what attention heads actually do; LayerDrop (Fan et al.)
+introduces structured depth dropout; Longformer, BigBird, Performers, and Sparse Scaling
+Transformers each replace O(n²) attention with a more efficient pattern for long
+sequences.
+
+The **parameter-efficient adaptation** cluster covers prompting-era techniques: PET
+(Schick & Schütze 2020) shows cloze-style patterns let small models match GPT-3 in
+few-shot settings; soft prompt tuning (Lester et al. 2021) learns continuous prompt
+embeddings rather than fine-tuning weights.
 
 ## Related areas
 

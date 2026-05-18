@@ -2,9 +2,9 @@
 
 What can computation do, and what are its limits? This directory covers the mathematical
 and philosophical foundations of computation — from the first published algorithm (Lovelace,
-1843) through Turing's formalization of computability, Shannon's information theory, and
-automated theorem proving up to 2016. It spans 173 years and is the intellectual bedrock
-for every other area in this repo.
+1843) through Turing's formalization of computability, Shannon's information theory,
+dataflow and parallel computing architectures, and automated theorem proving up to 2023.
+It spans 180 years and is the intellectual bedrock for every other area in this repo.
 
 ## Where to start
 
@@ -17,13 +17,20 @@ for every other area in this repo.
 
 ## How the papers relate
 
-The arc runs from the concept of a programmable machine (Lovelace) through the formal
-definition of computation (Turing) and its information-theoretic dimension (Shannon) to
-automated reasoning (Robinson 1965, mechanized reasoning 2016) and the limits of
-computation (Gödel, complexity theory). Behavior and teleology (Wiener & Rosenblueth,
-1943) and Licklider's vision of human-computer symbiosis (1960) appear here as
-foundational ideas about what computation is *for*, sitting alongside the mathematical
+The main arc runs from the concept of a programmable machine (Lovelace) through the
+formal definition of computation (Turing) and its information-theoretic dimension
+(Shannon) to automated reasoning (Robinson 1965, mechanized reasoning 2016) and the
+limits of computation (Gödel incompleteness and its implications for computing, surveyed
+2023). Behavior and teleology (Wiener & Rosenblueth 1943) and Licklider's human-computer
+symbiosis (1960) ask what computation is *for*, sitting alongside the mathematical
 results about what it *can* do.
+
+A parallel thread covers **dataflow and parallel computing**: Dennis & Misunas (1975)
+proposed an architecture in which instructions fire as soon as their operands arrive,
+replacing the sequential program counter with data-driven scheduling; Hillis & Steele
+(1986) showed how this scales to massively parallel SIMD machines (the Connection
+Machine), developing parallel prefix and scan algorithms that underpin modern GPU
+computing.
 
 ## Related areas
 
